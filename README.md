@@ -2,6 +2,8 @@
 
 Let any AI agent make pictures and videos with your ComfyUI, from plain English.
 
+**Watch the video:** [I let AI agents run my ComfyUI, and cut token use 92x (Claude Code, Codex, local Qwen 4)](https://youtu.be/GXHKdvNXwJQ)
+
 > "Make me four pictures of a cabin in the snow, turn the best one into a video, and send them to my phone."
 
 Claude Code, Codex, pi, OpenClaw, Cursor, or a small local model: they all can run a command, so they all can
