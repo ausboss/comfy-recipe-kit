@@ -2,8 +2,7 @@
 
 Let any AI agent make pictures and videos with your ComfyUI, from plain English.
 
-**Watch the video:** [I let Claude Code run my ComfyUI. Here's how to set it up (Codex and offline too)](EP16-VIDEO-LINK)
-<!-- EP16-VIDEO-LINK: put the Ep16 YouTube link here once it's up -->
+**Watch the video:** [I let AI agents run my ComfyUI, and cut token use 92x (Claude Code, Codex, local Qwen 4)](https://youtu.be/GXHKdvNXwJQ)
 
 ![Claude Code gets one sentence, makes three cabin pictures with ComfyUI, picks the best one and turns it into a short video](docs/run.webp)
 
